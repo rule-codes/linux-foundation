@@ -3,4 +3,5 @@ description: "Shared root namespace for Linux Foundation documents."
 homepage: "https://rule.codes"
 readme:
   family: E
+embedded-target: Linux Foundation
 layer: standards
